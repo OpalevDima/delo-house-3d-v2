@@ -1,0 +1,1570 @@
+{
+ "id": "house-a",
+ "name": "Delo House D4",
+ "units": "mm",
+ "source": "план + фасады заказчика, оцифровано по габаритам 17 800 × 9 500",
+ "footprint": {
+  "width": 17800,
+  "depth": 9500
+ },
+ "levels": {
+  "floor": 0,
+  "eave": 3200,
+  "ridge": 4800,
+  "ground": -500
+ },
+ "roof": {
+  "type": "gable",
+  "ridgeAxis": "x",
+  "overhang": 0,
+  "thickness": 60,
+  "skylight": {
+   "x0": 7400,
+   "x1": 10400,
+   "panels": 3,
+   "fromRidge": 200,
+   "length": 1300,
+   "slope": "+z"
+  },
+  "chimney": {
+   "x": 11000,
+   "fromRidge": 700,
+   "top": 5400
+  },
+  "snowGuard": 900
+ },
+ "wallTypes": {
+  "ext": {
+   "label": "наружная"
+  },
+  "int": {
+   "label": "перегородка"
+  },
+  "column": {
+   "label": "опора навеса"
+  }
+ },
+ "walls": [
+  {
+   "id": "w01",
+   "type": "ext",
+   "rect": [
+    0,
+    0,
+    17800,
+    400
+   ],
+   "axis": "x",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "window",
+     "offset": 2320,
+     "width": 1200,
+     "sill": 0,
+     "height": 2400
+    },
+    {
+     "type": "window",
+     "offset": 4380,
+     "width": 1180,
+     "sill": 0,
+     "height": 2400
+    },
+    {
+     "type": "window",
+     "offset": 7400,
+     "width": 500,
+     "sill": 1500,
+     "height": 600
+    },
+    {
+     "type": "window",
+     "offset": 11380,
+     "width": 1180,
+     "sill": 0,
+     "height": 2400
+    }
+   ],
+   "out": "-z"
+  },
+  {
+   "id": "w02",
+   "type": "ext",
+   "rect": [
+    0,
+    400,
+    400,
+    9100
+   ],
+   "axis": "y",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "window",
+     "offset": 2440,
+     "width": 790,
+     "sill": 900,
+     "height": 1500
+    },
+    {
+     "type": "window",
+     "offset": 3960,
+     "width": 780,
+     "sill": 900,
+     "height": 1500
+    },
+    {
+     "type": "window",
+     "offset": 5470,
+     "width": 780,
+     "sill": 900,
+     "height": 1500
+    }
+   ],
+   "out": "-x"
+  },
+  {
+   "id": "w03",
+   "type": "ext",
+   "rect": [
+    17400,
+    400,
+    17800,
+    7560
+   ],
+   "axis": "y",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "window",
+     "offset": 1290,
+     "width": 1190,
+     "sill": 900,
+     "height": 1500
+    }
+   ],
+   "out": "+x"
+  },
+  {
+   "id": "w04",
+   "type": "ext",
+   "rect": [
+    17400,
+    7560,
+    17800,
+    9500
+   ],
+   "axis": "y",
+   "thickness": 400,
+   "openings": [],
+   "out": "both"
+  },
+  {
+   "id": "w05",
+   "type": "ext",
+   "rect": [
+    0,
+    9100,
+    7450,
+    9500
+   ],
+   "axis": "x",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "window",
+     "offset": 2320,
+     "width": 1200,
+     "sill": 0,
+     "height": 2400
+    },
+    {
+     "type": "window",
+     "offset": 4380,
+     "width": 1180,
+     "sill": 0,
+     "height": 2400
+    }
+   ],
+   "out": "+z"
+  },
+  {
+   "id": "w06",
+   "type": "ext",
+   "rect": [
+    7030,
+    7560,
+    7450,
+    9100
+   ],
+   "axis": "y",
+   "thickness": 420,
+   "openings": [],
+   "out": "+x"
+  },
+  {
+   "id": "w07",
+   "type": "ext",
+   "rect": [
+    7450,
+    7560,
+    11380,
+    7960
+   ],
+   "axis": "x",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "entry",
+     "offset": 1010,
+     "width": 900,
+     "sill": 0,
+     "height": 2300
+    }
+   ],
+   "out": "+z"
+  },
+  {
+   "id": "w08",
+   "type": "ext",
+   "rect": [
+    11380,
+    7560,
+    17400,
+    7960
+   ],
+   "axis": "x",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "glazing",
+     "offset": 80,
+     "width": 5890,
+     "sill": 0,
+     "height": 2450
+    }
+   ],
+   "out": "+z"
+  },
+  {
+   "id": "w09",
+   "type": "ext",
+   "rect": [
+    10450,
+    9100,
+    11360,
+    9500
+   ],
+   "axis": "x",
+   "thickness": 400,
+   "openings": [],
+   "out": "+z"
+  },
+  {
+   "id": "w10",
+   "type": "ext",
+   "rect": [
+    7450,
+    9100,
+    17400,
+    9500
+   ],
+   "axis": "x",
+   "thickness": 400,
+   "openings": [
+    {
+     "type": "void",
+     "offset": 0,
+     "width": 9950,
+     "sill": 0,
+     "height": 2600
+    }
+   ],
+   "out": "both"
+  },
+  {
+   "id": "w11",
+   "type": "int",
+   "rect": [
+    410,
+    3880,
+    7030,
+    4100
+   ],
+   "axis": "x",
+   "thickness": 220,
+   "openings": [
+    {
+     "type": "door",
+     "offset": 2390,
+     "width": 720,
+     "sill": 0,
+     "height": 2100
+    },
+    {
+     "type": "door",
+     "offset": 3900,
+     "width": 770,
+     "sill": 0,
+     "height": 2100
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "type": "int",
+   "rect": [
+    7200,
+    3730,
+    10600,
+    3960
+   ],
+   "axis": "x",
+   "thickness": 230,
+   "openings": [
+    {
+     "type": "door",
+     "offset": 150,
+     "width": 700,
+     "sill": 0,
+     "height": 2100
+    },
+    {
+     "type": "door",
+     "offset": 2550,
+     "width": 700,
+     "sill": 0,
+     "height": 2100
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "type": "int",
+   "rect": [
+    10600,
+    3880,
+    11380,
+    4100
+   ],
+   "axis": "x",
+   "thickness": 220,
+   "openings": []
+  },
+  {
+   "id": "w14",
+   "type": "int",
+   "rect": [
+    3570,
+    400,
+    3720,
+    1890
+   ],
+   "axis": "y",
+   "thickness": 150,
+   "openings": []
+  },
+  {
+   "id": "w15",
+   "type": "int",
+   "rect": [
+    3570,
+    1890,
+    4310,
+    2060
+   ],
+   "axis": "x",
+   "thickness": 170,
+   "openings": []
+  },
+  {
+   "id": "w16",
+   "type": "int",
+   "rect": [
+    4160,
+    2060,
+    4310,
+    3880
+   ],
+   "axis": "y",
+   "thickness": 150,
+   "openings": []
+  },
+  {
+   "id": "w17",
+   "type": "int",
+   "rect": [
+    7030,
+    400,
+    7200,
+    4100
+   ],
+   "axis": "y",
+   "thickness": 170,
+   "openings": []
+  },
+  {
+   "id": "w18",
+   "type": "int",
+   "rect": [
+    8790,
+    400,
+    9010,
+    3730
+   ],
+   "axis": "y",
+   "thickness": 220,
+   "openings": []
+  },
+  {
+   "id": "w19",
+   "type": "int",
+   "rect": [
+    10600,
+    400,
+    10780,
+    3880
+   ],
+   "axis": "y",
+   "thickness": 180,
+   "openings": []
+  },
+  {
+   "id": "w20",
+   "type": "int",
+   "rect": [
+    2540,
+    4100,
+    2720,
+    5390
+   ],
+   "axis": "y",
+   "thickness": 180,
+   "openings": []
+  },
+  {
+   "id": "w21",
+   "type": "int",
+   "rect": [
+    410,
+    5390,
+    7200,
+    5620
+   ],
+   "axis": "x",
+   "thickness": 230,
+   "openings": [
+    {
+     "type": "door",
+     "offset": 730,
+     "width": 720,
+     "sill": 0,
+     "height": 2100
+    },
+    {
+     "type": "door",
+     "offset": 2410,
+     "width": 700,
+     "sill": 0,
+     "height": 2100
+    },
+    {
+     "type": "door",
+     "offset": 3970,
+     "width": 680,
+     "sill": 0,
+     "height": 2100
+    }
+   ]
+  },
+  {
+   "id": "w22",
+   "type": "int",
+   "rect": [
+    7200,
+    5540,
+    10600,
+    5770
+   ],
+   "axis": "x",
+   "thickness": 230,
+   "openings": [
+    {
+     "type": "door",
+     "offset": 1240,
+     "width": 920,
+     "sill": 0,
+     "height": 2100
+    }
+   ]
+  },
+  {
+   "id": "w23",
+   "type": "int",
+   "rect": [
+    10600,
+    5400,
+    11380,
+    5770
+   ],
+   "axis": "x",
+   "thickness": 370,
+   "openings": []
+  },
+  {
+   "id": "w24",
+   "type": "int",
+   "rect": [
+    4160,
+    5620,
+    4310,
+    7440
+   ],
+   "axis": "y",
+   "thickness": 150,
+   "openings": []
+  },
+  {
+   "id": "w25",
+   "type": "int",
+   "rect": [
+    3570,
+    7440,
+    4310,
+    7610
+   ],
+   "axis": "x",
+   "thickness": 170,
+   "openings": []
+  },
+  {
+   "id": "w26",
+   "type": "int",
+   "rect": [
+    3570,
+    7610,
+    3720,
+    9100
+   ],
+   "axis": "y",
+   "thickness": 150,
+   "openings": []
+  },
+  {
+   "id": "w27",
+   "type": "int",
+   "rect": [
+    7030,
+    5620,
+    7200,
+    7560
+   ],
+   "axis": "y",
+   "thickness": 170,
+   "openings": []
+  },
+  {
+   "id": "w28",
+   "type": "int",
+   "rect": [
+    10600,
+    5770,
+    10780,
+    7560
+   ],
+   "axis": "y",
+   "thickness": 180,
+   "openings": []
+  }
+ ],
+ "rooms": [
+  {
+   "id": "01",
+   "name": "Спальня",
+   "areaPlan": 12.3,
+   "area": 12.07,
+   "polygon": [
+    [
+     410,
+     400
+    ],
+    [
+     3570,
+     400
+    ],
+    [
+     3570,
+     2060
+    ],
+    [
+     4160,
+     2060
+    ],
+    [
+     4160,
+     3880
+    ],
+    [
+     410,
+     3880
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-01.jpg"
+  },
+  {
+   "id": "02",
+   "name": "Спальня",
+   "areaPlan": 10.4,
+   "area": 10.34,
+   "polygon": [
+    [
+     3720,
+     400
+    ],
+    [
+     7030,
+     400
+    ],
+    [
+     7030,
+     3880
+    ],
+    [
+     4310,
+     3880
+    ],
+    [
+     4310,
+     1890
+    ],
+    [
+     3720,
+     1890
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-02.jpg"
+  },
+  {
+   "id": "03",
+   "name": "Ванная",
+   "areaPlan": 5.4,
+   "area": 5.29,
+   "polygon": [
+    [
+     7200,
+     400
+    ],
+    [
+     8790,
+     400
+    ],
+    [
+     8790,
+     3730
+    ],
+    [
+     7200,
+     3730
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-03.jpg"
+  },
+  {
+   "id": "04",
+   "name": "Котельная",
+   "areaPlan": 5.4,
+   "area": 5.29,
+   "polygon": [
+    [
+     9010,
+     400
+    ],
+    [
+     10600,
+     400
+    ],
+    [
+     10600,
+     3730
+    ],
+    [
+     9010,
+     3730
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-04.jpg"
+  },
+  {
+   "id": "05",
+   "name": "Гостиная-столовая",
+   "areaPlan": 46.7,
+   "area": 46.27,
+   "polygon": [
+    [
+     10780,
+     400
+    ],
+    [
+     17400,
+     400
+    ],
+    [
+     17400,
+     7560
+    ],
+    [
+     10780,
+     7560
+    ],
+    [
+     10780,
+     5770
+    ],
+    [
+     11380,
+     5770
+    ],
+    [
+     11380,
+     3880
+    ],
+    [
+     10780,
+     3880
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-05.jpg"
+  },
+  {
+   "id": "06",
+   "name": "Ванная",
+   "areaPlan": 2.8,
+   "area": 2.75,
+   "polygon": [
+    [
+     410,
+     4100
+    ],
+    [
+     2540,
+     4100
+    ],
+    [
+     2540,
+     5390
+    ],
+    [
+     410,
+     5390
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-06.jpg"
+  },
+  {
+   "id": "07",
+   "name": "Холл",
+   "areaPlan": 6.4,
+   "area": 5.78,
+   "polygon": [
+    [
+     2720,
+     4100
+    ],
+    [
+     7200,
+     4100
+    ],
+    [
+     7200,
+     5390
+    ],
+    [
+     2720,
+     5390
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-07.jpg"
+  },
+  {
+   "id": "08",
+   "name": "Коридор",
+   "areaPlan": 6.0,
+   "area": 6.31,
+   "polygon": [
+    [
+     7250,
+     3960
+    ],
+    [
+     10600,
+     3960
+    ],
+    [
+     10600,
+     4100
+    ],
+    [
+     11380,
+     4100
+    ],
+    [
+     11380,
+     5400
+    ],
+    [
+     10600,
+     5400
+    ],
+    [
+     10600,
+     5540
+    ],
+    [
+     7250,
+     5540
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-08.jpg"
+  },
+  {
+   "id": "09",
+   "name": "Спальня",
+   "areaPlan": 12.3,
+   "area": 12.07,
+   "polygon": [
+    [
+     410,
+     5620
+    ],
+    [
+     4160,
+     5620
+    ],
+    [
+     4160,
+     7440
+    ],
+    [
+     3570,
+     7440
+    ],
+    [
+     3570,
+     9100
+    ],
+    [
+     410,
+     9100
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-09.jpg"
+  },
+  {
+   "id": "10",
+   "name": "Спальня",
+   "areaPlan": 10.4,
+   "area": 10.34,
+   "polygon": [
+    [
+     4310,
+     5620
+    ],
+    [
+     7030,
+     5620
+    ],
+    [
+     7030,
+     9100
+    ],
+    [
+     3720,
+     9100
+    ],
+    [
+     3720,
+     7610
+    ],
+    [
+     4310,
+     7610
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-10.jpg"
+  },
+  {
+   "id": "11",
+   "name": "Прихожая",
+   "areaPlan": 6.1,
+   "area": 6.09,
+   "polygon": [
+    [
+     7200,
+     5770
+    ],
+    [
+     10600,
+     5770
+    ],
+    [
+     10600,
+     7560
+    ],
+    [
+     7200,
+     7560
+    ]
+   ],
+   "heated": true,
+   "render": "renders/d4-11.jpg"
+  },
+  {
+   "id": "12",
+   "name": "Терраса",
+   "areaPlan": 28.5,
+   "area": 28.41,
+   "polygon": [
+    [
+     7450,
+     7960
+    ],
+    [
+     17400,
+     7960
+    ],
+    [
+     17400,
+     10990
+    ],
+    [
+     10450,
+     10990
+    ],
+    [
+     10450,
+     10410
+    ],
+    [
+     7450,
+     10410
+    ]
+   ],
+   "heated": false,
+   "render": "renders/d4-12.jpg"
+  }
+ ],
+ "foundation": {
+  "type": "plinth",
+  "polygon": [
+   [
+    0,
+    0
+   ],
+   [
+    17800,
+    0
+   ],
+   [
+    17800,
+    7960
+   ],
+   [
+    7450,
+    7960
+   ],
+   [
+    7450,
+    9500
+   ],
+   [
+    0,
+    9500
+   ]
+  ]
+ },
+ "deck": {
+  "polygon": [
+   [
+    7450,
+    7960
+   ],
+   [
+    17400,
+    7960
+   ],
+   [
+    17400,
+    10990
+   ],
+   [
+    10450,
+    10990
+   ],
+   [
+    10450,
+    10410
+   ],
+   [
+    7450,
+    10410
+   ]
+  ],
+  "thickness": 500,
+  "steps": [
+   {
+    "polygon": [
+     [
+      7450,
+      10410
+     ],
+     [
+      10450,
+      10410
+     ],
+     [
+      10450,
+      11010
+     ],
+     [
+      7450,
+      11010
+     ]
+    ],
+    "top": -250
+   }
+  ]
+ },
+ "furniture": [
+  {
+   "t": "bed",
+   "rect": [
+    430,
+    1010,
+    2370,
+    2570
+   ],
+   "head": "-x"
+  },
+  {
+   "t": "bed",
+   "rect": [
+    5030,
+    1010,
+    7020,
+    2570
+   ],
+   "head": "+x"
+  },
+  {
+   "t": "bed",
+   "rect": [
+    430,
+    6710,
+    2370,
+    8270
+   ],
+   "head": "-x"
+  },
+  {
+   "t": "box",
+   "rect": [
+    3720,
+    2060,
+    4160,
+    3880
+   ],
+   "h": 2400,
+   "k": "wardrobe"
+  },
+  {
+   "t": "box",
+   "rect": [
+    3720,
+    5620,
+    4160,
+    7440
+   ],
+   "h": 2400,
+   "k": "wardrobe"
+  },
+  {
+   "t": "box",
+   "rect": [
+    3720,
+    480,
+    4180,
+    1910
+   ],
+   "h": 750,
+   "k": "desk"
+  },
+  {
+   "t": "chair",
+   "c": [
+    4450,
+    1080
+   ],
+   "back": "+x"
+  },
+  {
+   "t": "box",
+   "rect": [
+    5240,
+    3500,
+    7020,
+    3880
+   ],
+   "h": 500
+  },
+  {
+   "t": "box",
+   "rect": [
+    3720,
+    7680,
+    4180,
+    9100
+   ],
+   "h": 750,
+   "k": "desk"
+  },
+  {
+   "t": "chair",
+   "c": [
+    4450,
+    8210
+   ],
+   "back": "+x"
+  },
+  {
+   "t": "box",
+   "rect": [
+    5240,
+    5620,
+    6570,
+    6020
+   ],
+   "h": 500
+  },
+  {
+   "t": "box",
+   "rect": [
+    6240,
+    7290,
+    7020,
+    9100
+   ],
+   "h": 750
+  },
+  {
+   "t": "box",
+   "rect": [
+    7200,
+    5770,
+    7760,
+    7560
+   ],
+   "h": 2400,
+   "k": "wardrobe"
+  },
+  {
+   "t": "box",
+   "rect": [
+    9950,
+    5770,
+    10600,
+    7560
+   ],
+   "h": 2400,
+   "k": "wardrobe"
+  },
+  {
+   "t": "box",
+   "rect": [
+    10780,
+    5770,
+    11360,
+    7560
+   ],
+   "h": 2400,
+   "k": "wardrobe"
+  },
+  {
+   "t": "wc",
+   "c": [
+    8510,
+    1710
+   ],
+   "back": "+x"
+  },
+  {
+   "t": "box",
+   "rect": [
+    8290,
+    2210,
+    8790,
+    2950
+   ],
+   "h": 850,
+   "k": "sink"
+  },
+  {
+   "t": "wc",
+   "c": [
+    710,
+    4480
+   ],
+   "back": "-x"
+  },
+  {
+   "t": "box",
+   "rect": [
+    1260,
+    4100,
+    1790,
+    4480
+   ],
+   "h": 850,
+   "k": "sink"
+  },
+  {
+   "t": "cyl",
+   "c": [
+    9310,
+    700
+   ],
+   "r": 280,
+   "h": 900
+  },
+  {
+   "t": "box",
+   "rect": [
+    9020,
+    1180,
+    9590,
+    1670
+   ],
+   "h": 850,
+   "k": "sink"
+  },
+  {
+   "t": "box",
+   "rect": [
+    9020,
+    1960,
+    9590,
+    3700
+   ],
+   "h": 900
+  },
+  {
+   "t": "box",
+   "rect": [
+    10780,
+    410,
+    11380,
+    3880
+   ],
+   "h": 900,
+   "k": "kitchen"
+  },
+  {
+   "t": "box",
+   "rect": [
+    12560,
+    410,
+    17400,
+    710
+   ],
+   "h": 2400,
+   "k": "wardrobe"
+  },
+  {
+   "t": "box",
+   "rect": [
+    12560,
+    1290,
+    13450,
+    3300
+   ],
+   "h": 900,
+   "k": "island"
+  },
+  {
+   "t": "table",
+   "rect": [
+    14420,
+    1870,
+    16440,
+    2700
+   ]
+  },
+  {
+   "t": "chair",
+   "c": [
+    14780,
+    1640
+   ],
+   "back": "-z"
+  },
+  {
+   "t": "chair",
+   "c": [
+    14780,
+    2930
+   ],
+   "back": "+z"
+  },
+  {
+   "t": "chair",
+   "c": [
+    15410,
+    1640
+   ],
+   "back": "-z"
+  },
+  {
+   "t": "chair",
+   "c": [
+    15410,
+    2930
+   ],
+   "back": "+z"
+  },
+  {
+   "t": "chair",
+   "c": [
+    16060,
+    1640
+   ],
+   "back": "-z"
+  },
+  {
+   "t": "chair",
+   "c": [
+    16060,
+    2930
+   ],
+   "back": "+z"
+  },
+  {
+   "t": "chair",
+   "c": [
+    14200,
+    2290
+   ],
+   "back": "-x"
+  },
+  {
+   "t": "chair",
+   "c": [
+    16660,
+    2290
+   ],
+   "back": "+x"
+  },
+  {
+   "t": "sofa",
+   "rect": [
+    13020,
+    4460,
+    15730,
+    5370
+   ],
+   "back": "-z"
+  },
+  {
+   "t": "sofa",
+   "rect": [
+    12520,
+    5940,
+    13440,
+    6810
+   ],
+   "back": "-x"
+  },
+  {
+   "t": "sofa",
+   "rect": [
+    15330,
+    5940,
+    16220,
+    6810
+   ],
+   "back": "+x"
+  },
+  {
+   "t": "cyl",
+   "c": [
+    14400,
+    6370
+   ],
+   "r": 400,
+   "h": 400
+  }
+ ],
+ "info": {
+  "name": "Delo House D4",
+  "url": "https://delohouse.com/delo-house-4",
+  "lead": "Просторный каркасный дом для семьи. Планировку можно немного изменить под заказчика.",
+  "specs": [
+   [
+    "Габариты",
+    "17,8 × 9,5 × 4,8 м"
+   ],
+   [
+    "Площадь застройки",
+    "185 м²"
+   ],
+   [
+    "Тёплая площадь",
+    "125 м²"
+   ],
+   [
+    "Комнаты",
+    "4 спальни · 2 санузла"
+   ],
+   [
+    "Конструкция",
+    "Каркас"
+   ],
+   [
+    "Фундамент",
+    "Плита или сваи"
+   ],
+   [
+    "Отделка",
+    "Кедровая доска"
+   ],
+   [
+    "Инженерия",
+    "Тёплый пол, вентиляция"
+   ]
+  ],
+  "key": [
+   [
+    "Срок",
+    "от 5 мес."
+   ],
+   [
+    "Цена",
+    "от 21 млн ₽"
+   ]
+  ],
+  "photos": [
+   {
+    "src": "photos/d4-facade.jpg",
+    "kind": "ext",
+    "rooms": [
+     "12"
+    ]
+   },
+   {
+    "src": "photos/d4-gable.jpg",
+    "kind": "ext",
+    "rooms": []
+   },
+   {
+    "src": "photos/d4-back.jpg",
+    "kind": "ext",
+    "rooms": []
+   },
+   {
+    "src": "photos/d4-terrace.jpg",
+    "kind": "ext",
+    "rooms": [
+     "12"
+    ]
+   },
+   {
+    "src": "photos/d4-hall.jpg",
+    "kind": "int",
+    "rooms": [
+     "07",
+     "08"
+    ]
+   },
+   {
+    "src": "photos/d4-dining.jpg",
+    "kind": "int",
+    "rooms": [
+     "05"
+    ]
+   },
+   {
+    "src": "photos/d4-kitchen.jpg",
+    "kind": "int",
+    "rooms": [
+     "05"
+    ]
+   },
+   {
+    "src": "photos/d4-bedroom.jpg",
+    "kind": "int",
+    "rooms": [
+     "01",
+     "02",
+     "09",
+     "10"
+    ]
+   },
+   {
+    "src": "photos/d4-living.jpg",
+    "kind": "int",
+    "rooms": [
+     "05"
+    ]
+   },
+   {
+    "src": "photos/d4-bedroom2.jpg",
+    "kind": "int",
+    "rooms": [
+     "01",
+     "09"
+    ]
+   }
+  ],
+  "gallery": [
+   "photos/d4-facade.jpg",
+   "photos/d4-living.jpg",
+   "photos/d4-dining.jpg",
+   "photos/d4-kitchen.jpg",
+   "photos/d4-hall.jpg",
+   "photos/d4-bedroom2.jpg",
+   "photos/d4-bedroom.jpg",
+   "photos/d4-terrace.jpg",
+   "photos/d4-gable.jpg",
+   "photos/d4-back.jpg"
+  ],
+  "area": "125 м²"
+ },
+ "glb": {
+  "file": "models/d4.glb.js",
+  "scale": 6,
+  "light": {
+   "house": "models/d4_house_light.jpg",
+   "roof": "models/d4_roof_light.jpg",
+   "furniture": "models/d4_furniture_light.jpg",
+   "ground": "models/d4_ground_shadow.jpg"
+  },
+  "lightOpen": {
+   "house": "models/d4_house_light_open.jpg",
+   "furniture": "models/d4_furniture_light_open.jpg",
+   "ground": "models/d4_ground_shadow_open.jpg"
+  },
+  "lightNoFurn": {
+   "house": "models/d4_house_light_open_nofurn.jpg",
+   "ground": "models/d4_ground_shadow_open_nofurn.jpg"
+  }
+ }
+}
